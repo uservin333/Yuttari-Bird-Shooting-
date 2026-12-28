@@ -8,4 +8,4 @@ Yuttari Bird Shooting is a simple shooting game where you need to shoot a bird, 
 - Platform: Tic-80
 - Language: Lua
 - Developer: Ivon;3
-- Old version: (GDrive)[https://drive.google.com/drive/folders/1ynAlxeX4zSNCv14hJB2CTaPQzIWHkfgq]
+- Old version: [GDrive](https://drive.google.com/drive/folders/1ynAlxeX4zSNCv14hJB2CTaPQzIWHkfgq)
