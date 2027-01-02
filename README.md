@@ -2,6 +2,8 @@
 A simple shooting game by Ivon;3
 ![Menu](screenshot/ybh4-261228-205956-299.jpg)
 
+[PLAY GAME](https://uservin333.github.io/Yuttari-Bird-Shooting-/)
+
 ## About
 Yuttari Bird Shooting is a simple shooting game where you need to shoot a bird, get money, shoot again, and so on. Don't worry about money because you're from a rich family.
 
