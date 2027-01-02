@@ -2,10 +2,17 @@
 A simple shooting game by Ivon;3
 ![Menu](screenshot/ybh4-261228-205956-299.jpg)
 
-[PLAY GAME](https://uservin333.github.io/Yuttari-Bird-Shooting-/Game/)
-
 ## About
 Yuttari Bird Shooting is a simple shooting game where you need to shoot a bird, get money, shoot again, and so on. Don't worry about money because you're from a rich family.
+
+## Game
+On computer the keys are: Arrow keys (self explanatory) and Z (Fire and confirm)
+On mobile devices, there is a button automatically appear, There is DPad (self explanatory) and A (Fire and Confirm)
+
+The gameplay is very simple, prepare your ammos and go shoot the birds. Use left and right arrow keys to aim. and Z or Fire to shoot.
+
+Click link below to play the game
+[PLAY GAME](https://uservin333.github.io/Yuttari-Bird-Shooting-/Game/)
 
 ## Another words
 This game is inspired from duck hunt (old game in my grandpa's house). I'm in my semester break during the development of this game. My grandpa also He invited me to go bird shooting. I was forced to go because it was a family tradition. To be honest, I like shooting birds, it relieves stress. From that I got the idea for this game.
